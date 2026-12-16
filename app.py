@@ -26,6 +26,8 @@ with st.sidebar:
     if st.button("Surprise me"):
         st.session_state["example_index"] = (st.session_state.get("example_index", -1) + 1) % len(TEST_EXAMPLES)
         st.session_state["use_example"] = True
+    if st.button("Use starter flower"):
+        st.session_state["use_example"] = False
     sample = None
     expected = None
     if st.session_state.get("use_example"):
