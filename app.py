@@ -56,4 +56,4 @@ with right:
         st.exception(exc)
         st.stop()
 
-st.markdown("*The app only queries the serving endpoint; it never retrains the model.*")
+st.markdown("*The app queries the serving endpoint with its own service principal and never retrains the model.*")
